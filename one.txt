@@ -1,2 +1,6 @@
+Hello
 one
 1
+Another feature 
+
+Adding dark mode funchiolity 
